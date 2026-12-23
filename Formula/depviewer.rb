@@ -1,29 +1,29 @@
-# Written by scripts/formula.sh in flbaue/depviewer for v0.5.0. Do not edit by hand.
+# Written by scripts/formula.sh in flbaue/depviewer for v0.6.0. Do not edit by hand.
 class Depviewer < Formula
   desc "Shows the dependencies of a code base as arcs next to a collapsible tree"
   homepage "https://github.com/flbaue/depviewer"
-  version "0.5.0"
+  version "0.6.0"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/flbaue/depviewer/releases/download/v0.5.0/depviewer-darwin-arm64"
-      sha256 "d6e57f86df31040b239a01d27d0379ea3f46ffc3608abca81ab0e0da3a3fdeef"
+      url "https://github.com/flbaue/depviewer/releases/download/v0.6.0/depviewer-darwin-arm64"
+      sha256 "c05dd9cd4b027add4ca8a397fcd92513961e7e8fdcfefe8d5c10abbab2a4ebc4"
     end
     on_intel do
-      url "https://github.com/flbaue/depviewer/releases/download/v0.5.0/depviewer-darwin-amd64"
-      sha256 "799d2c8e846f809dd4bfb5a4d131215574d81a853a03ffa2457e0086b14fabd0"
+      url "https://github.com/flbaue/depviewer/releases/download/v0.6.0/depviewer-darwin-amd64"
+      sha256 "01ab8df9e48038d2534b54ba3f1d75df5df441c949f878c38c8411264e8fd0ef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/flbaue/depviewer/releases/download/v0.5.0/depviewer-linux-arm64"
-      sha256 "a869860e6189cf1af68c3895ef9047574af5e16d35003f16098119d99a5872f4"
+      url "https://github.com/flbaue/depviewer/releases/download/v0.6.0/depviewer-linux-arm64"
+      sha256 "2031ce0e5d51a8242cedec10186e47622a17dab97df5ded95412884a07f55245"
     end
     on_intel do
-      url "https://github.com/flbaue/depviewer/releases/download/v0.5.0/depviewer-linux-amd64"
-      sha256 "3880d60959f324b0820ca44d0e6e8888340b5e0ff7a8c85d24502b0de39f65f2"
+      url "https://github.com/flbaue/depviewer/releases/download/v0.6.0/depviewer-linux-amd64"
+      sha256 "5c1c7398a4a1e617806a564dc1a1e9a4404956e030f6235c8ff51bd094834360"
     end
   end
 
@@ -32,6 +32,6 @@ class Depviewer < Formula
   end
 
   test do
-    assert_equal "v0.5.0", shell_output("#{bin}/depviewer --version").strip
+    assert_equal "v0.6.0", shell_output("#{bin}/depviewer --version").strip
   end
 end
